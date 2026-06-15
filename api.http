@@ -1,0 +1,33 @@
+### 1. Criar um novo usuário
+POST http://localhost:3000/usuarios/registro
+Content-Type: application/json
+
+{
+  "name": "Natália",
+  "email": "natalia@teste.com",
+  "password": "senha-segura"
+}
+
+### 2. Fazer Login
+POST http://localhost:3000/usuarios/login
+Content-Type: application/json
+
+{
+  "email": "natalia@teste.com",
+  "password": "senha-segura"
+}
+
+### 3. Criar um Produto (Rota Protegida)
+POST http://localhost:3000/produtos
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc4MTA0OTMyNCwiZXhwIjoxNzgxMDU2NTI0fQ.6kykaQqVz7emLhogjoChxzvmfYYertehB6w6K3f_fdE
+
+{
+  "name": "Ração de Gato",
+  "description": "Ração premium sabor salmão 1kg",
+  "price": 35.90
+}
+
+### 4. Listar Produtos (Rota Protegida)
+GET http://localhost:3000/produtos
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc4MTA0OTMyNCwiZXhwIjoxNzgxMDU2NTI0fQ.6kykaQqVz7emLhogjoChxzvmfYYertehB6w6K3f_fdE

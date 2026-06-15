@@ -1,0 +1,13 @@
+{
+  "name": "meu-projeto-fullstack",
+  "version": "1.0.0",
+  "description": "Sistema Fullstack PetShop Admin",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest api.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
